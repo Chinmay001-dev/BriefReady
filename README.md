@@ -22,6 +22,23 @@ python -m streamlit run app.py
 ## Live app
 https://briefready-med7rwuupmcccyvju97xrp.streamlit.app
 
+## Round 3 additions
+
+- Answer a decision the request does not settle, inside the app. The answer is marked `[your input]` and kept out of the client's own words.
+- `samples/briefs.json` is a hand-labelled set of 18 sample requests, checked by `tests/test_rules.py`.
+- Save the draft as `.md` or `.json` and reopen the `.json` in the app with no account.
+
+## Checks
+
+    python -m unittest discover -s tests -t .
+    python -m tests.scoreboard
+
+The tests need no streamlit and no network: they import `rules.py` only, so they run anywhere Python 3 runs. The page itself is not covered by them.
+
+## Requirements
+
+`pip install -r requirements.txt`. The range `streamlit>=1.65,<2` installs 1.65 on Python 3.10 and 1.68 or newer on Python 3.11 and above; both run the app. Python 3.11 or newer is recommended, because streamlit 1.68 requires it.
+
 ## Limits
 
 The rules cover common website, app and software briefs. Unusual phrasing gets quoted for review instead of guessed at, and the draft is editable so a person can correct it before sending.
