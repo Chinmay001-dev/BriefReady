@@ -1,0 +1,311 @@
+[
+  {
+    "id": "s01-bakery-full",
+    "request": "We need a website for our bakery by 15 January. Budget is ₹40,000. We will supply the photos and logo. Our customers order cakes online, so there needs to be a menu and a contact page. Our manager approves the design.",
+    "expected": {
+      "missing": [],
+      "confirmed_contains": [
+        "website for our bakery",
+        "40,000",
+        "photos and logo",
+        "menu and a contact page",
+        "manager approves"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s02-all-vague",
+    "request": "We want something modern and clean for our new brand. Make it look professional. It should be nice.",
+    "expected": {
+      "missing": [
+        "Deadline",
+        "Budget",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [],
+      "unclear_contains": [
+        "modern and clean",
+        "professional",
+        "nice"
+      ]
+    }
+  },
+  {
+    "id": "s03-landing-asap",
+    "request": "Need a landing page ASAP. Modern look, clean design.",
+    "expected": {
+      "missing": [
+        "Budget",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [],
+      "unclear_contains": [
+        "landing page ASAP",
+        "Modern look"
+      ]
+    }
+  },
+  {
+    "id": "s04-dashboard-signoff",
+    "request": "Please build a dashboard for our sales team by Friday. Budget: Rs. 25,000. We will provide the data. Priya signs off on the final design.",
+    "expected": {
+      "missing": [],
+      "confirmed_contains": [
+        "dashboard for our sales team",
+        "25,000",
+        "We will provide the data",
+        "signs off"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s05-bullets-no-slots",
+    "request": "- A contact form\n- A gallery of our work\n- An admin login",
+    "expected": {
+      "missing": [
+        "Deadline",
+        "Budget",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "contact form",
+        "gallery of our work",
+        "admin login"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s06-five-page-quote",
+    "request": "Quote me for a 5-page website. My budget is $800 and I need it by 1 March.",
+    "expected": {
+      "missing": [
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "5-page website",
+        "$800"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s07-store-content-and-signoff",
+    "request": "We have the logo and the photos ready. Our marketing lead approves the copy before it goes live. Build a store with a cart and checkout.",
+    "expected": {
+      "missing": [
+        "Deadline",
+        "Budget",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "We have the logo",
+        "marketing lead approves",
+        "store with a cart"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s08-app-for-dogs",
+    "request": "Make me an app like Instagram but for dogs. Soon. I'll pay well.",
+    "expected": {
+      "missing": [
+        "Budget",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "app like Instagram"
+      ],
+      "unclear_contains": [
+        "Soon",
+        "pay well"
+      ]
+    }
+  },
+  {
+    "id": "s09-newsletter-launch",
+    "request": "We want to launch a newsletter in April. Can you build the signup page?",
+    "expected": {
+      "missing": [
+        "Budget",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "launch a newsletter",
+        "signup page"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s10-parents-deadline",
+    "request": "For: parents of primary school kids. Deadline: 20 Feb. Build a booking page for after-school classes.",
+    "expected": {
+      "missing": [
+        "Budget",
+        "Who supplies content",
+        "Sign-off"
+      ],
+      "confirmed_contains": [
+        "parents of primary school kids",
+        "Deadline: 20 Feb",
+        "booking page"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s11-run-on-budget-no-symbol",
+    "request": "i need a website with login payment and a blog and i want it done quickly and my budget is 10000",
+    "expected": {
+      "missing": [
+        "Deadline",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "website with login"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s12-one-word",
+    "request": "Website.",
+    "expected": {
+      "missing": [
+        "Deadline",
+        "Budget",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "Website."
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s13-law-firm",
+    "request": "Hi, we're a small law firm in Jaipur. We need a website with a page for each practice area and a contact form. Our partner, Mr Sharma, will approve all copy. We can send you the photos ourselves. Please quote by 30 December.",
+    "expected": {
+      "missing": [
+        "Budget",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "website with a page for each practice area",
+        "Mr Sharma, will approve",
+        "We can send you the photos"
+      ],
+      "unclear_contains": [
+        "we're a small law firm"
+      ]
+    }
+  },
+  {
+    "id": "s14-gym-app",
+    "request": "Build an app for tracking my gym workouts. Budget 5000 rupees. I want it by next Sunday.",
+    "expected": {
+      "missing": [
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "app for tracking my gym workouts",
+        "5000 rupees"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s15-salon-booking",
+    "request": "Can you make us a booking system for our salon? Clients book appointments online. We'll handle the content. Budget: 60k. Go live in March.",
+    "expected": {
+      "missing": [
+        "Sign-off"
+      ],
+      "confirmed_contains": [
+        "booking system for our salon",
+        "We'll handle the content",
+        "Budget: 60k"
+      ],
+      "unclear_contains": []
+    }
+  },
+  {
+    "id": "s16-startup-logo",
+    "request": "our startup needs a logo and a pitch deck. we have no money for it. we need it fast.",
+    "expected": {
+      "missing": [
+        "Deadline",
+        "Budget",
+        "Who supplies content",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "logo and a pitch deck"
+      ],
+      "unclear_contains": [
+        "no money",
+        "need it fast"
+      ]
+    }
+  },
+  {
+    "id": "s17-tuition-centre",
+    "request": "We run a tuition centre. Need a site where parents can see class timetables and pay fees online. Deadline is 10 Jan. Our accountant signs off on payments.",
+    "expected": {
+      "missing": [
+        "Budget",
+        "Who supplies content"
+      ],
+      "confirmed_contains": [
+        "site where parents can see class timetables",
+        "Deadline is 10 Jan",
+        "accountant signs off"
+      ],
+      "unclear_contains": [
+        "We run a tuition centre"
+      ]
+    }
+  },
+  {
+    "id": "s18-portfolio",
+    "request": "I want a portfolio website for myself. Modern. By 5 Jan. I'll provide my own images and text.",
+    "expected": {
+      "missing": [
+        "Budget",
+        "Sign-off",
+        "Audience"
+      ],
+      "confirmed_contains": [
+        "portfolio website",
+        "By 5 Jan",
+        "I'll provide my own images"
+      ],
+      "unclear_contains": [
+        "Modern"
+      ]
+    }
+  }
+]
